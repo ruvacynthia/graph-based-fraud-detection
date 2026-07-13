@@ -1,0 +1,14 @@
+# Data (never commit the raw dataset)
+*.csv
+/data/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Python
+__pycache__/
+*.pyc
+.env
+
+# OS
+.DS_Store
